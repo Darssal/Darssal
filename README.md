@@ -10,14 +10,14 @@
 
 ## Research
 
-### [Persistent Retrieval in Hierarchical Memory Systems for Long-Context Agents: A Controlled Evaluation](https://conf.papercept.net/conferences/conferences/SMC26/program/SMC26_ContentListWeb_3.html#tua16_05)
+### [Persistent Retrieval in Hierarchical Memory Systems for Long-Context Agents: A Controlled Evaluation](https://doi.org/10.1109/SMC63593.2026.11788607)
 
 **Hushuang Shen\***, Yuan Wang\*<br>
-**IEEE SMC 2026 · Accepted · 共同一作**（\* Equal contribution）
+**IEEE SMC 2026, pp. 3171–3176 (2026.10) · Published · 共同一作**（\* Equal contribution）
 
 固定模型、解码、提示与检索预算，在长上下文任务中比较记忆配置，分析证据充足与稀缺条件下持久检索的作用。
 
-[Official Program](https://conf.papercept.net/conferences/conferences/SMC26/program/SMC26_ContentListWeb_3.html#tua16_05) · [MemLab](https://github.com/Darssal/MemLab)
+[DOI](https://doi.org/10.1109/SMC63593.2026.11788607) · [IEEE Xplore](https://ieeexplore.ieee.org/document/11788607/) · [Official Program](https://conf.papercept.net/conferences/conferences/SMC26/program/SMC26_ContentListWeb_3.html#tua16_05) · [MemLab](https://github.com/Darssal/MemLab)
 
 ### [Two-Stage Recruitment Text Labeling via Lexicon-Guided Routing and Retrieval-Augmented Large Language Models](https://doi.org/10.3791/70153)
 
